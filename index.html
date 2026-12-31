@@ -1,0 +1,827 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Craft Makers</title>
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="description" content="Crie o site da sua empresa em menos de um minuto e baixe como arquivo, com tudo salvo dentro.">
+<link rel="stylesheet" href="/styles.css?v=20261230-construcao">
+<link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20viewBox%3D%270%200%2064%2064%27%3E%3Crect%20x%3D%2710%27%20y%3D%2713%27%20width%3D%2744%27%20height%3D%2738%27%20rx%3D%2717%27%20fill%3D%27%2300a653%27/%3E%3Crect%20x%3D%2716%27%20y%3D%2720%27%20width%3D%2732%27%20height%3D%2725%27%20rx%3D%2712%27%20fill%3D%27%2307231a%27/%3E%3Cellipse%20cx%3D%2726%27%20cy%3D%2731%27%20rx%3D%273.4%27%20ry%3D%275.4%27%20fill%3D%27%23c6f542%27/%3E%3Cellipse%20cx%3D%2738%27%20cy%3D%2731%27%20rx%3D%273.4%27%20ry%3D%275.4%27%20fill%3D%27%23c6f542%27/%3E%3C/svg%3E">
+</head>
+<body>
+
+<!-- Landing (deslogado, 28/12/2026): inspiração adaptada à Craft Makers —
+     verde/preta com robozinho, frase própria, nicho em caixa trocando,
+     seções reais clicáveis. Sem marca/texto/imagem de terceiros. -->
+<!-- Abertura (31/12/2026): direto na landing, sem tela de e-mail antes. -->
+<section id="tela-landing" class="lp" hidden>
+  <header class="lp-topo">
+    <a class="lp-marca" href="#lp-inicio" aria-label="Craft Makers — início"><svg class="logo-robo" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 6v7" stroke="#00c46a" stroke-width="3" stroke-linecap="round"/><circle cx="32" cy="5" r="4" fill="#b8f53d"/><rect x="10" y="13" width="44" height="38" rx="17" fill="#00a653"/><rect x="16" y="20" width="32" height="25" rx="12" fill="#07231a"/><ellipse cx="26" cy="31" rx="3.4" ry="5.4" fill="#c6f542"/><ellipse cx="38" cy="31" rx="3.4" ry="5.4" fill="#c6f542"/><path d="M27 40q5 4 10 0" fill="none" stroke="#c6f542" stroke-width="2.6" stroke-linecap="round"/><path d="M20 51h24l3 9H17z" fill="#009444"/></svg><span>Craft<strong>Makers</strong></span></a>
+    <nav class="lp-menu" aria-label="Seções da página">
+      <a href="#lp-inicio">Início</a>
+      <a href="#lp-como-funciona">Como funciona</a>
+      <a href="#lp-planos">Planos</a>
+      <a href="#lp-duvidas">Dúvidas</a>
+    </nav>
+    <div class="lp-topo-acoes">
+      <button type="button" class="lp-btn-entrar" data-lp-acao="entrar">Entrar</button>
+      <button type="button" class="lp-btn-usuario" data-lp-acao="entrar" aria-label="Entrar na minha conta">
+        <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4.5 20.5c1.6-3.4 4.3-5 7.5-5s5.9 1.6 7.5 5"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <div class="lp-hero" id="lp-inicio">
+    <div class="lp-hero-txt">
+      <span class="lp-selo">✦ Site pronto, sem programar</span>
+      <h1>Você diz o nicho.<br>A Craft Makers entrega o site da sua <span class="lp-nicho-caixa"><span id="lp-nicho">barbearia</span></span> pronto.</h1>
+      <p>Escreva o nome da empresa e o que ela faz: o sistema monta o site completo — foto forte na capa, serviços, WhatsApp e Instagram — e você edita conversando, do celular ou do computador. Depois é só baixar o arquivo, com tudo salvo dentro.</p>
+      <div class="lp-hero-botoes">
+        <button type="button" class="lp-btn principal" data-lp-acao="criar">Criar conta →</button>
+        <button type="button" class="lp-btn teste" data-lp-acao="teste">Testar grátis</button>
+      </div>
+      <p class="lp-hero-nota">Teste grátis com <strong>5 sites</strong> para criar, editar e baixar. Gostou? A assinatura mensal de <strong>R$ 34,75/mês</strong> no Pix libera sites sem limite por 30 dias.</p>
+    </div>
+    <div class="lp-hero-visual" aria-hidden="true">
+      <div class="lp-mock">
+        <div class="lp-mock-topo"><i></i><i></i><i></i><span>seusite.com.br</span></div>
+        <div class="lp-mock-capa">
+          <span class="lp-mock-nicho" id="lp-mock-nicho">Barbearia</span>
+          <strong id="lp-mock-nome">Navalha de Ouro</strong>
+          <small>Corte, barba e estilo — agende pelo WhatsApp</small>
+          <span class="lp-mock-cta">Chamar no WhatsApp</span>
+        </div>
+        <div class="lp-mock-linhas"><i></i><i></i><i></i></div>
+      </div>
+      <div class="lp-robo-flutua"><svg class="logo-robo" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 6v7" stroke="#00c46a" stroke-width="3" stroke-linecap="round"/><circle cx="32" cy="5" r="4" fill="#b8f53d"/><rect x="10" y="13" width="44" height="38" rx="17" fill="#00a653"/><rect x="16" y="20" width="32" height="25" rx="12" fill="#07231a"/><ellipse cx="26" cy="31" rx="3.4" ry="5.4" fill="#c6f542"/><ellipse cx="38" cy="31" rx="3.4" ry="5.4" fill="#c6f542"/><path d="M27 40q5 4 10 0" fill="none" stroke="#c6f542" stroke-width="2.6" stroke-linecap="round"/><path d="M20 51h24l3 9H17z" fill="#009444"/></svg></div>
+      <span class="lp-chip chip-1">💬 WhatsApp ligado</span>
+      <span class="lp-chip chip-2">⬇ Baixa como arquivo</span>
+      <span class="lp-chip chip-3">📱 Celular e PC</span>
+    </div>
+  </div>
+
+  <section class="lp-secao" id="lp-como-funciona">
+    <h2>Como funciona</h2>
+    <p class="lp-secao-sub">Do pedido ao site pronto em três passos — sem código, sem hospedagem para configurar.</p>
+    <div class="lp-passos">
+      <article class="lp-passo"><span class="lp-passo-num">1</span><h3>Conte da sua empresa</h3><p>Nome, nicho, WhatsApp e Instagram. Vale qualquer negócio: barbearia, salão, academia, pizzaria, clínica, oficina e o que mais você escrever.</p></article>
+      <article class="lp-passo"><span class="lp-passo-num">2</span><h3>A Craft Makers monta o site</h3><p>Foto forte na capa, serviços com fotos, sobre, localização e botões funcionando — cada site nasce diferente, no estilo do seu nicho. Ou escolha uma referência da galeria e ela vira a capa do seu site.</p></article>
+      <article class="lp-passo"><span class="lp-passo-num">3</span><h3>Edite conversando e baixe</h3><p>Peça mudanças escrevendo (“troca a cor”, “coloca o cardápio”, “tira essa foto”) ou toque direto no texto e na foto. Pronto? Baixe o site como um arquivo único, com tudo salvo dentro.</p></article>
+    </div>
+  </section>
+
+  <section class="lp-secao" id="lp-planos">
+    <h2>Planos</h2>
+    <p class="lp-secao-sub">Comece pelo teste grátis. Quando quiser criar sem limite, assine por <strong>R$ 34,75/mês</strong> no Pix.</p>
+    <div class="lp-planos">
+      <article class="lp-plano">
+        <h3>Teste grátis</h3>
+        <p class="lp-plano-destaque">5 sites</p>
+        <ul>
+          <li>Crie <strong>5 sites</strong> completos, do seu nicho</li>
+          <li>Edite no chat e tocando no site</li>
+          <li>Use as referências da galeria</li>
+          <li>Baixe os sites que você fez</li>
+          <li>Entre com o Google e complete nome e senha, em menos de um minuto</li>
+        </ul>
+        <button type="button" class="lp-btn teste" data-lp-acao="teste">Testar grátis →</button>
+      </article>
+      <article class="lp-plano destaque">
+        <span class="lp-plano-selo">Sem limite de sites</span>
+        <h3>Assinatura mensal</h3>
+        <p class="lp-plano-destaque">R$ 34,75<span class="lp-plano-mes">/mês</span></p>
+        <ul>
+          <li>Crie <strong>quantos sites quiser</strong> durante o mês</li>
+          <li>30 dias contados da liberação da sua conta</li>
+          <li>Editar, baixar e usar a galeria sem contador</li>
+          <li>Pague no Pix pelo QR Code ou código copia e cola</li>
+          <li>Depois de pagar, toque em <strong>Já paguei</strong> e sua conta é liberada após a confirmação</li>
+        </ul>
+        <button type="button" class="lp-btn principal" data-lp-acao="assinar">Assinar por R$ 34,75/mês →</button>
+      </article>
+    </div>
+  </section>
+
+  <section class="lp-secao" id="lp-duvidas">
+    <h2>Dúvidas</h2>
+    <div class="lp-faq">
+      <details><summary>Como funciona o teste grátis?</summary><p>Toque em <strong>Testar grátis</strong>, entre com o Google, complete nome e senha e já entre criando: você pode fazer <strong>5 sites</strong> completos, editar e baixar. O contador fica visível no seu painel.</p></details>
+      <details><summary>E depois que eu usar os 5 sites do teste?</summary><p>Seus sites já feitos continuam na sua conta para ver, editar e baixar. Para criar sites novos sem limite, assine por <strong>R$ 34,75/mês</strong> no Pix: depois do pagamento e da liberação, você cria quantos quiser por 30 dias.</p></details>
+      <details><summary>Preciso saber programar ou contratar hospedagem?</summary><p>Não. Você descreve a empresa, o sistema monta o site e você baixa um arquivo único com tudo dentro — fotos, textos e botões. Esse arquivo pode ir para qualquer hospedagem ou ser mandado direto para o cliente.</p></details>
+      <details><summary>Funciona para o meu tipo de negócio?</summary><p>Sim: o nicho é campo livre. Barbearia, salão, academia, pizzaria, cafeteria, clínica, advocacia, petshop, oficina, loja e outros nascem com fotos e estrutura do próprio nicho — inclusive cardápio em quadradinhos para comida, com pedido pelo WhatsApp.</p></details>
+      <details><summary>Como pago a assinatura mensal?</summary><p>A assinatura custa <strong>R$ 34,75/mês</strong> e é paga no Pix: na aba <strong>Pagamento</strong> da sua conta você escaneia o QR Code ou copia o código, paga no aplicativo do seu banco e toca em <strong>Já paguei</strong>. Aí aparece o botão para enviar o <strong>comprovante e o Gmail da sua conta</strong> no WhatsApp <strong>+55 27 99502-9835</strong>, com a mensagem já preenchida. Depois da confirmação do pagamento, sua conta é liberada e começam a contar os 30 dias de sites ilimitados. Perto do vencimento, o painel avisa.</p></details>
+      <details><summary>Posso editar o site depois de pronto?</summary><p>Pode, sem limite: converse no chat pedindo a mudança do seu jeito ou toque direto no texto e na foto — inclusive a foto da capa — no celular ou no computador. Salva sozinho.</p></details>
+    </div>
+  </section>
+
+  <footer class="lp-rodape">
+    <span class="lp-marca rodape"><svg class="logo-robo" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 6v7" stroke="#00c46a" stroke-width="3" stroke-linecap="round"/><circle cx="32" cy="5" r="4" fill="#b8f53d"/><rect x="10" y="13" width="44" height="38" rx="17" fill="#00a653"/><rect x="16" y="20" width="32" height="25" rx="12" fill="#07231a"/><ellipse cx="26" cy="31" rx="3.4" ry="5.4" fill="#c6f542"/><ellipse cx="38" cy="31" rx="3.4" ry="5.4" fill="#c6f542"/><path d="M27 40q5 4 10 0" fill="none" stroke="#c6f542" stroke-width="2.6" stroke-linecap="round"/><path d="M20 51h24l3 9H17z" fill="#009444"/></svg><span>Craft<strong>Makers</strong></span></span>
+    <p>Você diz o nicho. A Craft Makers entrega o site pronto.</p>
+    <button type="button" class="lp-btn teste" data-lp-acao="teste">Testar grátis →</button>
+  </footer>
+</section>
+
+<!-- Tela de entrada (31/12/2026): SÓ Entrar com Google — proibido
+     campo de e-mail (e nome/senha) na entrada, sem alternativa. -->
+<section id="tela-login" class="tela" hidden>
+  <div class="login-card">
+    <button type="button" id="btn-voltar-landing" class="btn-voltar-landing">← Voltar</button>
+    <div class="logo-robo-login" aria-hidden="true"><svg class="logo-robo" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 6v7" stroke="#00c46a" stroke-width="3" stroke-linecap="round"/><circle cx="32" cy="5" r="4" fill="#b8f53d"/><rect x="10" y="13" width="44" height="38" rx="17" fill="#00a653"/><rect x="16" y="20" width="32" height="25" rx="12" fill="#07231a"/><ellipse cx="26" cy="31" rx="3.4" ry="5.4" fill="#c6f542"/><ellipse cx="38" cy="31" rx="3.4" ry="5.4" fill="#c6f542"/><path d="M27 40q5 4 10 0" fill="none" stroke="#c6f542" stroke-width="2.6" stroke-linecap="round"/><path d="M20 51h24l3 9H17z" fill="#009444"/></svg></div>
+    <h1 id="login-titulo">Craft Makers</h1>
+    <p id="login-subtitulo">Entre com o Google para continuar.</p>
+    <button id="btn-google" class="btn-google" type="button">
+      <svg viewBox="0 0 24 24" width="20" height="20"><path fill="#4285F4" d="M23.5 12.3c0-.9-.1-1.5-.3-2.2H12v4.3h6.5c-.1 1.1-.8 2.7-2.4 3.8l3.7 2.9c2.3-2.1 3.7-5.1 3.7-8.8z"/><path fill="#34A853" d="M12 24c3.2 0 5.9-1.1 7.9-2.9l-3.7-2.9c-1 .7-2.4 1.2-4.2 1.2-3.2 0-5.9-2.1-6.8-5.1L1.3 17.2C3.3 21.2 7.3 24 12 24z"/><path fill="#FBBC05" d="M5.2 14.3c-.2-.7-.4-1.5-.4-2.3s.1-1.6.4-2.3L1.3 6.8C.5 8.4 0 10.1 0 12s.5 3.6 1.3 5.2l3.9-2.9z"/><path fill="#EA4335" d="M12 4.7c1.8 0 3 .8 3.7 1.4l3.3-3.2C17.9 1.1 15.2 0 12 0 7.3 0 3.3 2.8 1.3 6.8l3.9 2.9c.9-2.9 3.6-5 6.8-5z"/></svg>
+      Entrar com Google
+    </button>
+    <small id="login-aviso-caminho">Depois do Google, você completa só nome e senha.</small>
+    <p id="login-erro" class="erro login-aviso" role="alert" hidden></p>
+    <p id="login-ok" class="login-ok login-aviso" role="status" hidden></p>
+    <p id="google-fallback" class="google-fallback" hidden>
+      <span id="google-fallback-txt">Se a página do Google não abriu, toque aqui:</span>
+      <a id="google-fallback-link" href="#" target="_blank" rel="noopener noreferrer">Abrir o login do Google</a><span id="google-fallback-extra" hidden>
+      · <a href="https://supabase.com/dashboard" target="_blank" rel="noopener noreferrer">Abrir o painel do Supabase</a></span>
+    </p>
+  </div>
+</section>
+
+<!-- Completar cadastro (31/12/2026): só aparece DEPOIS de voltar do
+     Google autenticado; só nome e senha, e só então segue (teste
+     grátis de 5 sites ou aguardando a assinatura Pix de R$ 34,75,
+     conforme o caminho). Dono/admin não passa por aqui. -->
+<section id="tela-completar-cadastro" class="tela" hidden>
+  <div class="login-card">
+    <div class="logo-robo-login" aria-hidden="true"><svg class="logo-robo" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 6v7" stroke="#00c46a" stroke-width="3" stroke-linecap="round"/><circle cx="32" cy="5" r="4" fill="#b8f53d"/><rect x="10" y="13" width="44" height="38" rx="17" fill="#00a653"/><rect x="16" y="20" width="32" height="25" rx="12" fill="#07231a"/><ellipse cx="26" cy="31" rx="3.4" ry="5.4" fill="#c6f542"/><ellipse cx="38" cy="31" rx="3.4" ry="5.4" fill="#c6f542"/><path d="M27 40q5 4 10 0" fill="none" stroke="#c6f542" stroke-width="2.6" stroke-linecap="round"/><path d="M20 51h24l3 9H17z" fill="#009444"/></svg></div>
+    <h1 id="completar-titulo">Complete seu cadastro</h1>
+    <p id="completar-subtitulo">Você entrou com o Google. Agora complete só nome e senha para continuar.</p>
+    <form id="form-completar-cadastro" class="login-form">
+      <label>Nome<input id="completar-nome" type="text" autocomplete="name" required maxlength="120" placeholder="Seu nome"></label>
+      <label>Senha<input id="completar-senha" type="password" autocomplete="new-password" required minlength="8" maxlength="200" placeholder="Mínimo 8 caracteres"></label>
+      <button class="btn-login" type="submit" id="btn-completar-cadastro">Continuar →</button>
+      <small id="completar-aviso">Depois de completar, sua conta segue para a assinatura mensal de R$ 34,75/mês (Pix).</small>
+    </form>
+    <p id="completar-erro" class="erro login-aviso" role="alert" hidden></p>
+    <p id="completar-ok" class="login-ok login-aviso" role="status" hidden></p>
+    <button id="btn-completar-sair" class="btn-grande secundario" type="button">↩ Sair / usar outra conta do Google</button>
+  </div>
+</section>
+
+<!-- Assinatura vencida/bloqueada/aguardando: tela simples com como pagar -->
+<section id="tela-assinatura" class="tela" hidden>
+  <div class="login-card">
+    <div class="logo-robo-login" aria-hidden="true"><svg class="logo-robo" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 6v7" stroke="#00c46a" stroke-width="3" stroke-linecap="round"/><circle cx="32" cy="5" r="4" fill="#b8f53d"/><rect x="10" y="13" width="44" height="38" rx="17" fill="#00a653"/><rect x="16" y="20" width="32" height="25" rx="12" fill="#07231a"/><ellipse cx="26" cy="31" rx="3.4" ry="5.4" fill="#c6f542"/><ellipse cx="38" cy="31" rx="3.4" ry="5.4" fill="#c6f542"/><path d="M27 40q5 4 10 0" fill="none" stroke="#c6f542" stroke-width="2.6" stroke-linecap="round"/><path d="M20 51h24l3 9H17z" fill="#009444"/></svg></div>
+    <h1 id="assinatura-titulo">Assinatura</h1>
+    <p id="assinatura-txt">—</p>
+    <div id="assinatura-pagamento"></div>
+    <button id="btn-assinatura-atualizar" class="btn-google" type="button">Verificar se já fui liberado</button>
+    <button id="btn-assinatura-sair" class="btn-grande secundario" type="button">↩ Sair da conta</button>
+  </div>
+</section>
+
+<!-- Sistema: barra lateral + área principal -->
+<div id="app" hidden>
+  <aside id="sidebar" class="sidebar">
+    <div class="side-logo"><svg class="logo-robo" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 6v7" stroke="#00c46a" stroke-width="3" stroke-linecap="round"/><circle cx="32" cy="5" r="4" fill="#b8f53d"/><rect x="10" y="13" width="44" height="38" rx="17" fill="#00a653"/><rect x="16" y="20" width="32" height="25" rx="12" fill="#07231a"/><ellipse cx="26" cy="31" rx="3.4" ry="5.4" fill="#c6f542"/><ellipse cx="38" cy="31" rx="3.4" ry="5.4" fill="#c6f542"/><path d="M27 40q5 4 10 0" fill="none" stroke="#c6f542" stroke-width="2.6" stroke-linecap="round"/><path d="M20 51h24l3 9H17z" fill="#009444"/></svg><span>Craft<br>Makers</span><button id="btn-fechar-menu" class="btn-fechar-menu" type="button" aria-label="Fechar menu">✕</button></div>
+    <label class="side-busca"><span>⌕</span><input id="side-busca" placeholder="Procurar opção do menu..."></label>
+    <nav class="side-nav">
+      <button data-ir="inicio" class="side-item"><span class="side-ico">⌂</span> Dashboard</button>
+      <button data-ir="galeria" class="side-item"><span class="side-ico">▦</span> Galeria de referências</button>
+      <button data-ir="meus-sites" class="side-item"><span class="side-ico">▤</span> Meus Projetos</button>
+      <button id="nav-colecao" class="side-item"><span class="side-ico">♥</span> Minha Coleção</button>
+      <button id="nav-editor" class="side-item"><span class="side-ico">✎</span> Editor Visual</button>
+      <button id="nav-ia" class="side-item"><span class="side-ico">✦</span> IA Personalizadora</button>
+      <button data-ir="gerador" class="side-item"><span class="side-ico">✧</span> Gerador de Prompt</button>
+      <button data-ir="conta" class="side-item"><span class="side-ico">⚙</span> Configurações</button>
+      <button data-ir="pagamento" class="side-item"><span class="side-ico">◆</span> Pagamento</button>
+      <button data-ir="admin" id="menu-admin" class="side-item" hidden><span class="side-ico">♛</span> Contas e assinaturas</button>
+      <button data-ir="suporte" class="side-item"><span class="side-ico">🎧</span> Suporte</button>
+      <button id="btn-sair" class="side-item"><span class="side-ico">↩</span> Sair</button>
+    </nav>
+    <div class="side-plano">
+      <div class="side-plano-ico">✦</div>
+      <strong id="side-plano-titulo">Sua assinatura</strong>
+      <p id="side-plano-txt">—</p>
+      <button class="side-plano-btn" data-ir="conta">Ver minha conta →</button>
+    </div>
+    <div class="side-rodape">Painel → Gerador de Prompt → Prévia → baixar</div>
+  </aside>
+  <div id="side-fundo" hidden></div>
+
+  <div class="conteudo">
+  <div id="aviso-vencimento" class="aviso-vencimento" role="alert" hidden></div>
+  <header class="topo">
+    <span class="topo-esq"><button id="btn-menu" class="btn-menu" type="button" aria-label="Abrir menu" aria-expanded="false">☰</button><span class="marca" id="topo-titulo">Painel</span></span>
+    <div class="topo-dir">
+      <span id="nome-topo" class="nome-topo"></span>
+      <span id="avatar-inicial" class="avatar-inicial" aria-hidden="true">C</span>
+      <img id="foto-topo" class="foto-topo" alt="" hidden>
+    </div>
+  </header>
+
+  <main>
+    <!-- Painel inicial: rolagem estilo aplicativo, remodelado para criar sites -->
+    <section id="view-inicio" class="view dash">
+      <div class="dash-ola">
+        <div><h2>👋 <span id="bemvindo-nome">Olá!</span></h2></div>
+        <img id="foto-perfil" class="hero-foto" alt="" hidden>
+      </div>
+      <div class="dash-hero">
+        <div class="dash-hero-txt">
+          <span class="dash-selo">🚀 Bem-vindo ao Craft Makers</span>
+          <h2>Transforme suas ideias em <em>sites profissionais!</em></h2>
+          <p>Escolha uma referência em foto, personalize com IA e baixe seu site de forma rápida e fácil.</p>
+          <button class="btn-explorar" data-ir="galeria">🚀 Explorar referências →</button>
+        </div>
+        <div class="dash-note" aria-hidden="true">
+          <div class="dash-note-tela"><svg class="logo-robo grande" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 6v7" stroke="#00c46a" stroke-width="3" stroke-linecap="round"/><circle cx="32" cy="5" r="4" fill="#b8f53d"/><rect x="10" y="13" width="44" height="38" rx="17" fill="#00a653"/><rect x="16" y="20" width="32" height="25" rx="12" fill="#07231a"/><ellipse cx="26" cy="31" rx="3.4" ry="5.4" fill="#c6f542"/><ellipse cx="38" cy="31" rx="3.4" ry="5.4" fill="#c6f542"/><path d="M27 40q5 4 10 0" fill="none" stroke="#c6f542" stroke-width="2.6" stroke-linecap="round"/><path d="M20 51h24l3 9H17z" fill="#009444"/></svg><strong>Craft Makers</strong><small>Crie. Personalize. Baixe.</small><span class="dash-note-btn">Começar agora</span></div>
+          <div class="dash-note-base"></div>
+        </div>
+        <ul class="dash-selinhos">
+          <li>⚡ Criação Rápida</li><li>🎨 Design Moderno</li><li>🤖 IA Integrada</li><li>📱 100% Responsivo</li>
+        </ul>
+      </div>
+      <div class="dash-numeros">
+        <article><span class="dash-ico verde">▦</span><div><strong id="dash-templates">—</strong><span>Referências em foto</span></div></article>
+        <article><span class="dash-ico verde">▤</span><div><strong id="stat-feitos">0</strong><span>Projetos Criados</span></div></article>
+        <article><span class="dash-ico rosa">♥</span><div><strong id="dash-favoritos">0</strong><span>Referências favoritas</span></div></article>
+        <article><span class="dash-ico verde">●</span><div><strong id="stat-assinatura">—</strong><span>Assinatura</span><small id="stat-assinatura-sub"></small></div></article>
+      </div>
+      <div class="dash-linha">
+        <article class="painel-card dash-acoes-card">
+          <h3>⚡ Ações Rápidas</h3>
+          <div class="dash-acoes">
+            <button data-ir="galeria"><span>▦</span>Ver galeria de referências</button>
+            <button id="acao-novo"><span>＋</span>Criar Novo Projeto</button>
+            <button id="acao-colecao"><span>♥</span>Minha Coleção</button>
+            <button id="acao-ia"><span>✦</span>Usar IA para Personalizar</button>
+            <button id="acao-editor"><span>▶</span>Abrir Editor</button>
+          </div>
+        </article>
+        <button class="dash-ia-card" id="acao-ia-card" type="button">
+          <span class="dash-robo" aria-hidden="true">🤖</span>
+          <span><strong>Conte com a IA do Craft Makers!</strong>
+          <small>Descreva o que deseja e nós criamos o site para você.</small>
+          <em>Saiba Mais →</em></span>
+        </button>
+      </div>
+      <div class="dash-linha recentes">
+        <article class="painel-card dash-recentes">
+          <div class="bloco-topo"><h3>▤ Seus Projetos Recentes</h3><button class="link-topo" data-ir="meus-sites">Ver todos →</button></div>
+          <div id="dash-recentes"></div>
+        </article>
+        <article class="painel-card dash-conquistas">
+          <h3>🏆 Suas Conquistas</h3>
+          <div class="dash-trofeu" aria-hidden="true">🏆</div>
+          <p id="dash-conquista-txt">Sua primeira conquista está a caminho!</p>
+          <div class="dash-progresso"><i id="dash-progresso-barra"></i></div>
+          <small id="dash-progresso-txt"></small>
+        </article>
+      </div>
+      <div class="cartoes" hidden>
+        <article><strong id="stat-hospedados">0</strong></article>
+      </div>
+
+      <article class="painel-card bloco">
+        <div class="bloco-topo"><h3>Progresso dos seus sites</h3><button class="link-topo" data-ir="meus-sites">Abrir</button></div>
+        <div id="funil-sites"></div>
+      </article>
+
+      <article class="painel-card bloco">
+        <div class="bloco-topo"><h3>Últimos 14 dias</h3><span class="legenda"><i class="ponto verde-ponto"></i>Sites criados</span></div>
+        <div id="grafico-14d" class="grafico" role="img" aria-label="Gráfico de sites criados nos últimos 14 dias"></div>
+        <p class="bloco-nota" id="grafico-nota"></p>
+      </article>
+
+      <article class="painel-card bloco">
+        <div class="bloco-topo"><h3>Sua conta</h3><button class="link-topo" data-ir="conta">Ver minha conta</button></div>
+        <div class="uso-linhas" id="uso-linhas"></div>
+      </article>
+
+      <article class="painel-card bloco">
+        <div class="bloco-topo"><h3>Sites recentes</h3><button class="link-topo" data-ir="meus-sites">Ver todos</button></div>
+        <div id="lista-sites"></div>
+      </article>
+    </section>
+
+    <!-- Gerador de Prompt -->
+    <section id="view-gerador" class="view" hidden>
+      <h2>Gerador de Prompt</h2>
+      <p class="ajuda">Preencha os dados da empresa. O sistema cria um <strong>prompt completo com mais de 5 mil linhas</strong> do site ideal, falando de adaptar o site para <strong>todos os celulares</strong> (pequeno, grande, iPhone, Android, tablet, notebook e PC) — aí você copia, baixa ou envia para a <strong>Prévia</strong> para montar o site.</p>
+      <form id="form-prompt" class="form">
+        <label>Nome da empresa<input id="g-nome" required maxlength="120" autocomplete="organization" placeholder="Ex.: Academia Corpo Livre"></label>
+        <label>Nicho (escreva o seu)<input id="g-nicho" required maxlength="80" placeholder="Ex.: lava-jato, salão de beleza, pizzaria, oficina mecânica..."></label>
+        <label>WhatsApp (com DDD)<input id="g-whatsapp" type="tel" inputmode="tel" autocomplete="tel" maxlength="20" placeholder="Ex.: 27 99999-9999"></label>
+        <p class="status erro-status" id="g-whatsapp-erro" role="alert" hidden></p>
+        <label>Instagram (opcional)<input id="g-instagram" maxlength="60" placeholder="@suaempresa"></label>
+        <label>Cidade (opcional)<input id="g-cidade" maxlength="80" placeholder="Ex.: São Gabriel da Palha/ES"></label>
+        <label>Endereço (opcional)<input id="g-endereco" maxlength="160" autocomplete="street-address" placeholder="Ex.: Rua das Flores, 123, Centro"></label>
+        <label>Horário (opcional)<input id="g-horario" maxlength="80" placeholder="Ex.: Seg a sex, 8h às 18h"></label>
+        <label>CNPJ (opcional)<input id="g-cnpj" maxlength="18" inputmode="numeric" placeholder="Ex.: 12.345.678/0001-90"></label>
+        <label>Estilo desejado<select id="g-estilo">
+          <option value="">Automático (padrão do nicho)</option>
+          <option value="premium">Premium</option>
+          <option value="minimalista">Minimalista</option>
+          <option value="colorido">Colorido</option>
+          <option value="classico">Clássico</option>
+        </select></label>
+        <label>Cor desejada (opcional)<input id="g-cor" placeholder="Ex.: preto e dourado, azul, roxo..."></label>
+        <label>Observações (opcional)<textarea id="g-obs" rows="3" placeholder="Ex.: destacar aula experimental grátis, tom jovem, mostrar depoimentos..."></textarea></label>
+        <label>Fotos da empresa (opcional, pode várias)<input id="g-foto" type="file" accept="image/*" multiple></label>
+        <p class="ajuda" id="g-foto-status" hidden></p>
+        <button class="btn-grande" type="submit">✦ Gerar prompt</button>
+      </form>
+      <div id="prompt-resultado" class="prompt-resultado" hidden>
+        <h3>Seu prompt completo</h3>
+        <p id="prompt-contador" class="prompt-contador" role="status"></p>
+        <textarea id="prompt-texto" rows="12" spellcheck="false" readonly aria-label="Prompt gerado com mais de 5 mil linhas"></textarea>
+        <div class="prompt-acoes">
+          <button id="btn-copiar-prompt" class="btn-grande secundario" type="button">Copiar prompt</button>
+          <button id="btn-baixar-prompt-txt" class="btn-grande secundario" type="button">Baixar .txt</button>
+          <button id="btn-baixar-prompt-md" class="btn-grande secundario" type="button">Baixar .md</button>
+          <button id="btn-enviar-previa" class="btn-grande verde" type="button">Enviar para a Prévia →</button>
+        </div>
+        <p class="prompt-nota">O prompt completo de +5 mil linhas é o que você copia e baixa. “Enviar para a Prévia” usa o núcleo essencial dele para montar o site rápido, sem travar o celular.</p>
+        <p id="prompt-status" class="status" hidden></p>
+      </div>
+    </section>
+
+    <!-- Prévia: chat em tela cheia (estilo Lovable). O site abre inteiro
+         pelo botão "Ver o site"; nada de metade chat / metade site. -->
+    <section id="view-previa" class="view" hidden>
+      <!-- Tela de criar prévia (referência do Derick, 23/12): limpa, clara,
+           robozinho verde, "O que vamos criar, [nome]?" e caixa grande. -->
+      <div id="criar-previa" class="criar-previa">
+        <button id="criar-voltar-chat" class="criar-voltar" type="button" hidden>← Voltar ao chat</button>
+        <svg class="mascote" viewBox="0 0 240 200" role="img" aria-label="Robozinho verde do Craft Makers segurando uma janelinha de site">
+          <defs>
+            <linearGradient id="masc-corpo" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#2ee6a8"/><stop offset=".55" stop-color="#00c46a"/><stop offset="1" stop-color="#009444"/>
+            </linearGradient>
+            <linearGradient id="masc-cabeca" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#37e8b0"/><stop offset="1" stop-color="#00a653"/>
+            </linearGradient>
+          </defs>
+          <ellipse cx="122" cy="188" rx="52" ry="8" fill="#0a3d24" opacity=".14"/>
+          <path d="M122 18 v14" stroke="#009444" stroke-width="5" stroke-linecap="round"/>
+          <circle cx="122" cy="14" r="7" fill="#b8f53d" stroke="#009444" stroke-width="3"/>
+          <path d="M78 128 q-26 4 -34 -16" fill="none" stroke="#00a653" stroke-width="13" stroke-linecap="round"/>
+          <path d="M166 124 q24 -8 26 -30" fill="none" stroke="#00a653" stroke-width="13" stroke-linecap="round"/>
+          <circle cx="193" cy="90" r="10" fill="#2ee6a8"/>
+          <g transform="rotate(-8 38 96)">
+            <rect x="8" y="72" width="60" height="48" rx="9" fill="#ffffff" stroke="#cfe8d8" stroke-width="2"/>
+            <rect x="8" y="72" width="60" height="14" rx="7" fill="#009444"/>
+            <circle cx="17" cy="79" r="3" fill="#fff"/><circle cx="27" cy="79" r="3" fill="#b8f53d"/><circle cx="37" cy="79" r="3" fill="#fff" opacity=".7"/>
+            <rect x="16" y="94" width="28" height="6" rx="3" fill="#123524"/>
+            <rect x="16" y="104" width="40" height="5" rx="2.5" fill="#b9c9bf"/>
+            <rect x="16" y="112" width="20" height="5" rx="2.5" fill="#00c46a"/>
+          </g>
+          <rect x="72" y="28" width="100" height="86" rx="38" fill="url(#masc-cabeca)"/>
+          <rect x="84" y="42" width="76" height="58" rx="27" fill="#07231a"/>
+          <ellipse cx="107" cy="68" rx="7" ry="11" fill="#c6f542"/>
+          <ellipse cx="137" cy="68" rx="7" ry="11" fill="#c6f542"/>
+          <path d="M112 86 q10 8 20 0" fill="none" stroke="#c6f542" stroke-width="4" stroke-linecap="round"/>
+          <circle cx="93" cy="84" r="5" fill="#2ee6a8" opacity=".55"/><circle cx="151" cy="84" r="5" fill="#2ee6a8" opacity=".55"/>
+          <path d="M88 112 h68 l10 52 a14 14 0 0 1 -14 17 h-60 a14 14 0 0 1 -14 -17 z" fill="url(#masc-corpo)"/>
+          <ellipse cx="122" cy="146" rx="24" ry="18" fill="#eafff3" opacity=".92"/>
+          <path d="M104 148 a10 10 0 0 1 18 -5 a8 8 0 0 1 14 6 a7 7 0 0 1 -6 7 h-20 a8 8 0 0 1 -6 -8z" fill="#00c46a"/>
+          <rect x="92" y="176" width="20" height="12" rx="6" fill="#007a38"/>
+          <rect x="132" y="176" width="20" height="12" rx="6" fill="#007a38"/>
+        </svg>
+        <h2 class="criar-titulo">O que vamos <span class="criar-verde">criar</span>, <span id="criar-nome">você</span>?</h2>
+        <!-- Barra de prompt (25/12, referência visual do Derick): caixa
+             branca grande bem arredondada, digitar em cima, embaixo o +
+             de anexar à esquerda e microfone + voz + Criar à direita. -->
+        <form id="form-criar" class="criar-caixa barra-prompt">
+          <label class="criar-rotulo" for="criar-texto">Descreva o site</label>
+          <textarea id="criar-texto" rows="3" aria-label="Descreva o site" placeholder="Descreva o site que você quer criar…"></textarea>
+          <div id="criar-fotos" class="criar-fotos" hidden></div>
+          <div class="barra-rodape">
+            <span class="barra-esq">
+              <button id="criar-anexar" class="barra-mais" type="button" title="Anexar fotos, referências ou arquivo de prompt" aria-label="Anexar" aria-haspopup="menu" aria-expanded="false">＋</button>
+              <span id="criar-menu-anexar" class="menu-anexar" role="menu" aria-label="Anexar" hidden>
+                <button id="criar-menu-foto" type="button" role="menuitem">🖼 Anexar fotos e referências <small>(até 10)</small></button>
+                <button id="criar-arquivo" type="button" role="menuitem">📄 Enviar prompt em arquivo .txt</button>
+                <button id="criar-colar" type="button" role="menuitem">📋 Colar prompt copiado</button>
+              </span>
+            </span>
+            <input id="criar-arquivo-input" type="file" accept=".txt,.md,text/plain,text/markdown" hidden>
+            <input id="criar-foto-input" type="file" accept="image/*" multiple hidden>
+            <span class="barra-dir">
+              <button id="criar-mic" class="barra-mic" type="button" title="Ditar falando (o texto entra na caixa)" aria-label="Ditar falando"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="9" y="2.5" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/></svg></button>
+              <button id="criar-voz" class="barra-voz" type="button" title="Conversar por voz: fala o pedido, eu crio e respondo falando" aria-label="Conversar por voz" aria-pressed="false"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 10v4M8 7v10M12 4.5v15M16 7v10M20 10v4"/></svg></button>
+              <button id="criar-btn" class="criar-btn barra-enviar" type="submit">Criar site →</button>
+            </span>
+          </div>
+          <p class="criar-dica-colar">Ex.: “site para a Barbearia Navalha de Ouro, WhatsApp 11 99999-8888” · colar com Ctrl+V também funciona.</p>
+          <p id="criar-aviso" class="criar-aviso barra-aviso" role="status" aria-live="polite" hidden></p>
+        </form>
+        <button id="criar-seus-sites" class="criar-seus-sites" type="button">Seus sites · <span id="criar-sites-num">0</span> <span aria-hidden="true">⌄</span></button>
+      </div>
+      <!-- Criar pensando: etapas visíveis de 10 a 20 segundos com
+           trabalho real do motor, robozinho e botão cancelar. -->
+      <div id="criando-pensando" class="criando-pensando" hidden role="status" aria-live="polite" aria-label="Criando seu site, pensando em etapas">
+        <div class="pensando-cartao">
+          <svg class="pensando-robo" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 6v7" stroke="#00c46a" stroke-width="3" stroke-linecap="round"/><circle cx="32" cy="5" r="4" fill="#b8f53d"/><rect x="10" y="13" width="44" height="38" rx="17" fill="#00a653"/><rect x="16" y="20" width="32" height="25" rx="12" fill="#07231a"/><ellipse cx="26" cy="31" rx="3.4" ry="5.4" fill="#c6f542"/><ellipse cx="38" cy="31" rx="3.4" ry="5.4" fill="#c6f542"/><path d="M27 40q5 4 10 0" fill="none" stroke="#c6f542" stroke-width="2.6" stroke-linecap="round"/><path d="M20 51h24l3 9H17z" fill="#009444"/></svg>
+          <h3>Criando seu site…</h3>
+          <p id="pensando-etapa" class="pensando-etapa">Entendendo seu pedido…</p>
+          <p id="pensando-detalhe" class="pensando-detalhe">Lendo seu pedido com calma…</p>
+          <div class="pensando-barra" aria-hidden="true"><div id="pensando-barra-preenche" class="pensando-barra-preenche"></div></div>
+          <ol id="pensando-etapas" class="pensando-etapas"></ol>
+          <button id="pensando-cancelar" class="pensando-cancelar" type="button">Cancelar criação</button>
+        </div>
+      </div>
+      <div class="previa-cabecalho">
+        <div class="previa-titulo">
+          <button id="btn-voltar-painel" class="btn-voltar-painel" type="button" aria-label="Voltar ao painel">←</button>
+          <div class="previa-titulo-txt">
+            <h2 id="previa-nome-site">Prévia</h2>
+          </div>
+        </div>
+        <div class="previa-dispositivo" role="group" aria-label="Ver prévia no computador ou no celular">
+          <button id="disp-pc" class="disp-btn ativo" type="button" aria-pressed="true">🖥 PC</button>
+          <button id="disp-celular" class="disp-btn" type="button" aria-pressed="false">📱 Celular</button>
+        </div>
+        <div class="previa-topo-acoes">
+          <span id="previa-salvo" class="previa-salvo">Prévia montada</span>
+          <button id="btn-novo-site" class="btn-novo-site" type="button">＋ Novo site</button>
+          <button id="btn-editar" class="btn-editar" type="button" disabled aria-pressed="false">✎ Editar</button>
+          <button id="btn-abrir-todo" class="btn-abrir-todo" type="button" disabled>👁 Ver o site</button>
+          <button id="btn-baixar-projeto" class="btn-topo-secundario" type="button" disabled title="Baixar o projeto separado em HTML, CSS e JavaScript">⬇ Projeto</button>
+          <button id="btn-baixar-react" class="btn-topo-secundario" type="button" disabled title="Baixar a versão React do site">⬇ React</button>
+          <button id="btn-baixar-topo" class="btn-baixar-topo" type="button" disabled>⬇ Baixar site</button>
+          <span class="menu-mais-wrap">
+            <button id="btn-menu-mais" class="btn-menu-mais" type="button" aria-haspopup="true" aria-expanded="false" aria-label="Mais opções do site" title="Mais opções: gerar, salvar, modos, brief, versão boa, congelar seção e detalhes do motor">⋯</button>
+            <span id="menu-mais" class="menu-mais" hidden role="menu" aria-label="Mais opções do site">
+              <span class="menu-mais-acoes">
+                <button id="btn-gerar" class="btn-ferramenta" type="button">Gerar site</button>
+                <button id="btn-salvar" class="btn-ferramenta" type="button" hidden>Salvar alterações</button>
+                <button id="btn-baixar" class="btn-ferramenta" type="button">⬇ Baixar arquivo único</button>
+                <button id="btn-hospedar" class="btn-ferramenta" type="button" hidden aria-hidden="true" tabindex="-1"></button>
+              </span>
+              <section id="motor-ferramentas" class="motor-ferramentas" aria-label="Modos do chat, brief do site, versão boa e seções congeladas">
+                <div class="modo-chat" role="group" aria-label="Modo do chat">
+                  <button type="button" class="modo-btn ativo" data-modo-chat="construir" aria-pressed="true">🔨 Construir</button>
+                  <button type="button" class="modo-btn" data-modo-chat="planejar" aria-pressed="false">🗺 Planejar</button>
+                  <button type="button" class="modo-btn" data-modo-chat="conversar" aria-pressed="false">💬 Conversar</button>
+                </div>
+                <p class="motor-ferramentas-dica" id="modo-chat-dica">Construir: o chat muda o site. Planejar mostra o plano sem gerar nada. Conversar responde sem alterar nada.</p>
+                <details class="brief-site">
+                  <summary>📌 Brief deste site (regras que valem em toda edição)</summary>
+                  <textarea id="brief-input" rows="2" maxlength="600" placeholder="Ex.: sem galeria, nunca antes/depois, tom premium, sempre destacar o WhatsApp"></textarea>
+                  <button type="button" id="btn-brief-salvar" class="btn-ferramenta">Salvar brief</button>
+                </details>
+                <div class="versao-boa-acoes">
+                  <button type="button" id="btn-versao-boa" class="btn-ferramenta">⭐ Marcar versão boa</button>
+                  <button type="button" id="btn-voltar-versao-boa" class="btn-ferramenta" hidden>↩ Voltar à versão boa</button>
+                  <span id="versao-boa-info" class="versao-boa-info"></span>
+                </div>
+                <details class="congelar-secoes">
+                  <summary>🔒 Congelar seção aprovada (chat e agentes não mexem)</summary>
+                  <div id="congelar-chips" class="congelar-chips"></div>
+                </details>
+              </section>
+              <details class="detalhe-motor">
+                <summary>Detalhes do motor e dos 100 agentes</summary>
+                <section id="motor-ia-painel" class="motor-ia-painel" hidden aria-label="Plano, 100 agentes verificadores e agente pesquisador do Motor de IA do Craft Makers"></section>
+              </details>
+            </span>
+          </span>
+        </div>
+      </div>
+      <p id="editar-dica" class="editar-dica" hidden>✎ <strong>Editando:</strong> toque num <strong>texto</strong> do site e escreva ali mesmo; toque numa <strong>foto</strong> — inclusive a foto de fundo da capa — para trocar; cada seção tem <strong>Remover seção</strong>. Salva sozinho e dá para desfazer.</p>
+      <div class="previa-palco">
+        <div class="chat-coluna">
+          <div class="chat-cabecalho">
+            <svg class="chat-robo" viewBox="0 0 64 64" aria-hidden="true"><path d="M32 6v7" stroke="#00c46a" stroke-width="3" stroke-linecap="round"/><circle cx="32" cy="5" r="4" fill="#b8f53d"/><rect x="10" y="13" width="44" height="38" rx="17" fill="#00a653"/><rect x="16" y="20" width="32" height="25" rx="12" fill="#07231a"/><ellipse cx="26" cy="31" rx="3.4" ry="5.4" fill="#c6f542"/><ellipse cx="38" cy="31" rx="3.4" ry="5.4" fill="#c6f542"/><path d="M27 40q5 4 10 0" fill="none" stroke="#c6f542" stroke-width="2.6" stroke-linecap="round"/><path d="M20 51h24l3 9H17z" fill="#009444"/></svg>
+            <div class="chat-cabecalho-txt"><strong>Craft Makers</strong><small>Escreve o que você quer — eu faço no site</small></div>
+            <button id="btn-novo-site-chat" class="btn-novo-chat" type="button">＋ Novo</button>
+          </div>
+      <!-- Chat limpo (Derick, 24/12): SÓ a conversa da pessoa com a IA e a
+           caixa de escrever. Controles moram na barra de cima da prévia e
+           no menu ⋯; colar/arquivo são ícones junto da caixa. -->
+      <div class="chat">
+        <div id="chat-msgs" class="chat-msgs" aria-live="polite"></div>
+        <p id="previa-status" class="status" hidden></p>
+        <p id="parte-selecionada" class="parte-selecionada" hidden><span id="parte-selecionada-txt">Falando do site todo</span><button id="parte-limpar" type="button" hidden aria-label="Limpar parte selecionada">✕</button></p>
+        <p id="chat-colar-aviso" class="chat-colar-aviso" role="status" aria-live="polite" hidden></p>
+        <!-- Mesma barra de prompt da tela de criar, no chat de edição. -->
+        <form id="form-chat" class="chat-form barra-prompt">
+          <textarea id="chat-input" rows="1" aria-label="Mensagem para o chat de edição" placeholder="Escreva o que quer mudar — ou peça: baixar o HTML"></textarea>
+          <div class="barra-rodape">
+            <span class="barra-esq">
+              <button type="button" id="btn-foto" class="barra-mais" title="Anexar fotos, referências ou arquivo de prompt" aria-label="Anexar" aria-haspopup="menu" aria-expanded="false">＋</button>
+              <span id="chat-menu-anexar" class="menu-anexar" role="menu" aria-label="Anexar" hidden>
+                <button id="chat-menu-foto" type="button" role="menuitem">🖼 Anexar fotos da empresa <small>(até 10)</small></button>
+                <button id="chat-arquivo" type="button" role="menuitem">📄 Enviar prompt em arquivo .txt</button>
+                <button id="chat-colar" type="button" role="menuitem">📋 Colar prompt copiado</button>
+              </span>
+            </span>
+            <input id="foto-input" type="file" accept="image/*" multiple hidden>
+            <input id="chat-arquivo-input" type="file" accept=".txt,.md,text/plain,text/markdown" hidden>
+            <span class="barra-dir">
+              <button type="button" id="btn-desfazer" class="barra-desfazer" title="Desfazer a última mudança" aria-label="Desfazer a última mudança" hidden>↩</button>
+              <button type="button" id="btn-refazer" class="barra-desfazer" title="Refazer a mudança desfeita" aria-label="Refazer a mudança desfeita" hidden>↪</button>
+              <button type="button" id="chat-mic" class="barra-mic" title="Ditar falando (o texto entra na caixa)" aria-label="Ditar falando"><svg viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><rect x="9" y="2.5" width="6" height="11" rx="3"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21"/></svg></button>
+              <button type="button" id="chat-voz" class="barra-voz" title="Conversar por voz: fala o pedido, eu aplico e respondo falando" aria-label="Conversar por voz" aria-pressed="false"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M4 10v4M8 7v10M12 4.5v15M16 7v10M20 10v4"/></svg></button>
+              <button type="submit" id="chat-enviar" class="barra-enviar" title="Enviar" aria-label="Enviar mensagem">Enviar ↑</button>
+            </span>
+          </div>
+        </form>
+      </div>
+        </div>
+        <div class="site-coluna">
+          <div class="previa-wrap" id="previa-wrap"><iframe id="previa-frame" title="Prévia do site" sandbox="allow-scripts allow-popups allow-popups-to-escape-sandbox"></iframe></div>
+          <div class="barra-edicao" id="barra-edicao" aria-label="Barra de edição" hidden>
+            <span class="barra-edicao-dica">Toque num texto e escreva ali mesmo · toque numa foto para trocar</span>
+            <button id="btn-editar-textos" class="btn-editar-textos" type="button">✎ Editar</button>
+            <button id="btn-foto-capa-previa" class="btn-flutuante-grande" type="button" hidden>📷 Trocar foto da capa</button>
+            <button id="btn-titulo-previa" class="btn-flutuante-grande" type="button" hidden>✎ Editar título</button>
+            <button id="btn-sair-editar-previa" class="btn-flutuante-sair" type="button" hidden>✓ Sair do Editar</button>
+          </div>
+          <section id="painel-editar" class="painel-editar" hidden aria-label="Painel de edição de textos e fotos">
+            <div class="painel-editar-topo">
+              <strong>✎ Editar textos e fotos</strong>
+              <span>Toque no texto do site e escreva ali mesmo, ou use estes campos grandes — muda na hora e salva sozinho.</span>
+              <button id="btn-sair-editar-painel" class="btn-flutuante-sair" type="button">✓ Sair do Editar</button>
+            </div>
+            <div id="painel-editar-campos" class="painel-editar-campos"></div>
+            <h3 class="painel-editar-fotos-titulo">📷 Fotos do site</h3>
+            <div id="painel-editar-fotos" class="painel-editar-fotos"></div>
+          </section>
+        </div>
+      </div>
+    </section>
+
+    <!-- Meus sites -->
+    <!-- Galeria de referências cartaz: 100 por nicho (25 nichos), filtro por nicho + paginação -->
+    <section id="view-galeria" class="view galeria" hidden>
+      <div class="galeria-cab">
+        <h2>Galeria de referências</h2>
+        <div class="galeria-filtros">
+          <label class="galeria-nicho-rotulo">Nicho
+            <select id="galeria-nicho" aria-label="Filtrar referências por nicho"></select>
+          </label>
+          <label class="galeria-busca"><span>⌕</span><input id="galeria-busca" type="search" placeholder="Buscar cartaz: burger, navalha, flores..."></label>
+        </div>
+        <p id="galeria-contagem" class="ajuda" aria-live="polite"></p>
+      </div>
+      <div id="galeria-grade" class="galeria-grade"></div>
+      <p id="galeria-vazia" class="ajuda" hidden>Nenhuma referência encontrada com essa busca/filtro. Limpe a busca para ver todas.</p>
+      <button id="galeria-mais" type="button" class="btn-grande secundario galeria-mais" hidden>Mostrar mais referências</button>
+    </section>
+
+    <section id="view-meus-sites" class="view" hidden>
+      <h2>Meus sites</h2>
+      <div id="lista-sites-2"></div>
+    </section>
+
+    <!-- Conta / assinatura mensal -->
+    <section id="view-conta" class="view" hidden>
+      <h2>Minha conta</h2>
+      <article class="painel-card bloco">
+        <div class="bloco-topo"><h3>Assinatura mensal</h3><span class="bloco-selo" id="conta-assinatura-selo">—</span></div>
+        <p class="ajuda" id="conta-assinatura-txt">—</p>
+        <div id="conta-pagamento"></div>
+        <button class="btn-grande" type="button" data-ir="pagamento" id="btn-conta-pagamento">Assinar por R$ 34,75/mês — ver como pagar no Pix →</button>
+      </article>
+      <article class="painel-card bloco">
+        <div class="bloco-topo"><h3>Seu uso</h3></div>
+        <div class="uso-linhas" id="conta-uso"></div>
+      </article>
+      <div class="conta-acoes">
+        <button id="btn-admin-conta" class="btn-grande" type="button" data-ir="admin" hidden>⚙ Contas e assinaturas</button>
+        <button id="btn-sair-conta" class="btn-grande secundario" type="button">↩ Sair da conta</button>
+      </div>
+    </section>
+
+    <!-- Pagamento Pix da assinatura: R$ 34,75/mês, QR + copia e cola -->
+    <section id="view-pagamento" class="view" hidden>
+      <h2>Pagamento</h2>
+      <article class="painel-card bloco">
+        <div class="bloco-topo"><h3>Assinatura mensal — R$ 34,75/mês</h3><span class="bloco-selo" id="pagamento-selo">Pix</span></div>
+        <p class="ajuda" id="pagamento-txt">—</p>
+        <div id="pagamento-pix"></div>
+      </article>
+    </section>
+
+    <section id="view-suporte" class="view" hidden>
+      <h2>Suporte</h2>
+      <article class="painel-card bloco">
+        <h3>Como podemos ajudar?</h3>
+        <p class="ajuda">Dentro do Craft Makers, a IA do chat de edição resolve a maioria dos pedidos: peça a mudança do jeito que você falaria com um designer. Para assinar ou renovar (R$ 34,75/mês no Pix), abra a aba Pagamento: lá estão o QR Code, o código copia e cola e o botão Já paguei — depois dele, envie o comprovante e o Gmail da sua conta no WhatsApp +55 27 99502-9835 pelo botão que aparece.</p>
+        <div class="hero-acoes">
+          <button class="btn-hero principal" id="suporte-ia">✦ Falar com a IA criadora</button>
+          <button class="btn-hero" data-ir="pagamento">Pagar assinatura — R$ 34,75/mês</button>
+          <button class="btn-hero" data-ir="conta">Ver minha conta e assinatura</button>
+          <button class="btn-hero" data-ir="galeria">Explorar referências</button>
+        </div>
+      </article>
+    </section>
+
+    <!-- Admin -->
+    <section id="view-admin" class="view" hidden>
+      <h2>Contas e assinaturas</h2>
+      <p class="ajuda">Só você vê esta tela. Aqui você controla a <strong>assinatura mensal de R$ 34,75/mês</strong> e o <strong>teste grátis</strong> de cada conta: quem está em teste cria somente 5 sites (o contador aparece no cartão da conta) e continua vendo/editando/baixando os feitos; quem pagou o Pix e tocou em <strong>Já paguei</strong> aparece com o destaque <strong>pagamento aguardando confirmação</strong> — confira no seu banco e <strong>libere</strong>: a conta vira assinatura ilimitada por 30 dias da liberação e o aguardando some. A pessoa é avisada nos últimos 3 dias e, vencendo, a conta bloqueia sozinha. Conta ativa usa tudo livre; bloqueada ou vencida não gera, não edita e não baixa.</p>
+      <article class="painel-card bloco">
+        <div class="bloco-topo"><h3>Pagamento da assinatura — Pix</h3></div>
+        <p class="ajuda">Mensalidade fixa de <strong>R$ 34,75/mês</strong> na chave Pix <strong>19608308720</strong>, com QR Code e código copia e cola na aba Pagamento de cada conta. O Pix estático não avisa o sistema: a pessoa paga, toca em <strong>Já paguei</strong>, a conta aparece aqui como <strong>pagamento aguardando confirmação</strong> e você libera depois de conferir no seu banco. Liberação automática só com gateway + webhook configurados (ver README).</p>
+        <form id="form-pagamento" class="form">
+          <label>Instruções extras para quem vai pagar (opcional)<textarea id="pag-instrucoes" rows="3" maxlength="600" placeholder="Ex.: depois de pagar, toque em Já paguei que eu confirmo e libero sua conta"></textarea></label>
+          <button class="btn-grande" type="submit">Salvar instruções</button>
+          <p class="status" id="pag-status" hidden></p>
+        </form>
+      </article>
+      <div id="lista-contas"></div>
+    </section>
+  </main>
+  </div>
+</div>
+
+
+<!-- Visualizar a referência: foto grande + composição que a IA interpreta -->
+<div id="modal-template" class="modal modal-template" hidden role="dialog" aria-modal="true" aria-labelledby="tpl-titulo">
+  <div class="tpl-card">
+    <div class="tpl-topo">
+      <button id="tpl-fechar" class="tpl-voltar" type="button">← Galeria</button>
+      <span class="tpl-nome"><strong id="tpl-titulo">Referência</strong><small id="tpl-categoria"></small></span>
+    </div>
+    <div id="tpl-palco" class="tpl-palco ref-palco ref-cartaz-grande">
+      <img id="tpl-foto" class="ref-cartaz-img-grande" alt="Produto do cartaz">
+    </div>
+    <div class="tpl-rodape">
+      <p id="tpl-desc" class="ajuda"></p>
+      <p id="tpl-composicao" class="ref-composicao"></p>
+      <p id="tpl-recursos" class="tpl-recursos"></p>
+      <div class="tpl-acoes">
+        <button id="tpl-fav" type="button" class="btn-grande secundario">☆ Favoritar</button>
+        <button id="tpl-colecao" type="button" class="btn-grande secundario">＋ Adicionar à minha coleção</button>
+        <button id="tpl-usar" type="button" class="btn-criar-site">Usar modelo →</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Etapa inteligente: a IA interpreta a referência e completa o site -->
+<div id="modal-usar-template" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="usar-titulo">
+  <div class="modal-card usar-card">
+    <h3 id="usar-titulo">Usar referência</h3>
+    <p class="ajuda">Preencha o que tiver — tudo é opcional. A IA monta o site completo com os dados da sua empresa e a imagem exata desta referência como capa/primeira foto do site. Depois você continua editando no chat e no Editar (dá para trocar a foto da capa quando quiser).</p>
+    <label>Nome da empresa <input id="usar-nome" placeholder="Ex.: Clínica Sorriso Vivo"></label>
+    <label>Nicho <input id="usar-nicho" placeholder="Ex.: Clínica odontológica"></label>
+    <label>Descrição curta <textarea id="usar-descricao" rows="3" placeholder="O que sua empresa faz, para quem, e o que a diferencia"></textarea></label>
+    <label>WhatsApp <input id="usar-whatsapp" inputmode="tel" placeholder="Ex.: 11 99999-8888"></label>
+    <label>Instagram <input id="usar-instagram" placeholder="@suaempresa"></label>
+    <label>Cidade <input id="usar-cidade" placeholder="Ex.: São Paulo"></label>
+    <label>Endereço <input id="usar-endereco" placeholder="Rua, número, bairro (para o mapa)"></label>
+    <label>Cor da identidade <span class="usar-cor"><input id="usar-cor" type="color" value="#009444"><span id="usar-cor-txt">cor da referência</span></span></label>
+    <div class="usar-fotos">
+      <button id="usar-fotos-btn" type="button" class="btn-grande secundario">＋ Logotipo e fotos dos serviços</button>
+      <input id="usar-fotos-input" type="file" accept="image/*" multiple hidden>
+      <div id="usar-fotos-mini" class="criar-miniaturas"></div>
+    </div>
+    <div class="modal-acoes">
+      <button id="usar-cancelar" type="button" class="btn-grande secundario">Voltar</button>
+      <button id="usar-confirmar" type="button" class="btn-criar-site">Criar meu site a partir desta referência →</button>
+    </div>
+  </div>
+</div>
+
+<!-- Site todo em tela cheia: como o visitante vê, rolável -->
+<div id="site-todo" class="site-todo" hidden role="dialog" aria-modal="true" aria-label="Site todo em tela cheia">
+  <div class="site-todo-topo">
+    <strong id="site-todo-titulo">Seu site</strong>
+    <span class="site-todo-acoes">
+      <button id="btn-editar-todo" class="btn-editar-todo" type="button" aria-pressed="false">✎ Editar</button>
+      <button id="btn-sair-editar" class="btn-sair-editar" type="button" hidden>Sair do Editar</button>
+      <button id="btn-foto-capa-todo" class="btn-editar-todo" type="button" hidden>📷 Trocar foto da capa</button>
+      <button id="btn-titulo-todo" class="btn-editar-todo" type="button" hidden>✎ Editar título</button>
+      <button id="btn-baixar-todo" class="btn-baixar-todo" type="button">⬇ Baixar</button>
+      <button id="btn-fechar-todo" class="btn-fechar-todo" type="button">← Voltar para o chat</button>
+    </span>
+  </div>
+  <p id="site-todo-dica" class="site-todo-dica" hidden>✓ <strong>Editando</strong> — toque num <strong>texto</strong> e escreva ali mesmo (salva ao sair do texto), numa <strong>foto</strong> (inclusive a de fundo da capa) para trocar, ou em <strong>Remover seção</strong>. Para parar, aperte <strong>Sair do Editar</strong>.</p>
+  <p id="site-todo-aviso" class="site-todo-aviso" role="status" aria-live="polite" hidden></p>
+  <iframe id="site-todo-frame" title="Site todo" sandbox="allow-scripts allow-popups allow-popups-to-escape-sandbox"></iframe>
+</div>
+
+<!-- Edição manual: tocar no texto/foto do site abre esta folha -->
+<div id="editor-manual" class="modal editor-manual" hidden role="dialog" aria-modal="true" aria-labelledby="editor-titulo">
+  <div class="modal-card editor-card">
+    <h3 id="editor-titulo">Editar</h3>
+    <p class="ajuda" id="editor-ajuda"></p>
+    <textarea id="editor-texto" rows="3" hidden></textarea>
+    <div id="editor-foto-acoes" class="editor-foto-acoes" hidden>
+      <button id="editor-trocar-foto" class="btn-grande" type="button">🖼 Trocar foto (abrir minha galeria)</button>
+      <button id="editor-outra-realista" class="btn-grande" type="button">✨ Trocar por outra foto realista do nicho</button>
+      <button id="editor-remover-foto" class="btn-grande perigo" type="button">Remover foto</button>
+    </div>
+    <input id="editor-foto-input" type="file" accept="image/*" hidden>
+    <div class="modal-acoes">
+      <button id="editor-cancelar" class="btn-texto" type="button">Cancelar</button>
+      <button id="editor-salvar" class="btn-grande" type="button">Salvar texto</button>
+    </div>
+    <p id="editor-status" class="status erro-status" hidden></p>
+  </div>
+</div>
+
+<!-- Modal de publicação (guardado, invisível para o usuário) -->
+<div id="modal-hospedar" class="modal" hidden>
+  <div class="modal-card">
+    <h3>Publicar site</h3>
+    <p class="ajuda">Confira o nome do projeto — é ele que vira o endereço do site. Pode editar.</p>
+    <label>Nome do projeto<input id="hospedar-nome"></label>
+    <p class="ajuda" id="hospedar-url-previa"></p>
+    <div class="modal-acoes">
+      <button id="hospedar-cancelar" class="btn-texto">Cancelar</button>
+      <button id="hospedar-confirmar" class="btn-grande verde">Publicar agora</button>
+    </div>
+    <p id="hospedar-status" class="status" hidden></p>
+  </div>
+</div>
+
+<script type="module" src="/app.js?v=20261230-construcao"></script>
+<!-- MODELO-CLAUDE-CHAT (Derick, 30/12/2026): conversa escura a esquerda,
+     previa limpa a direita. SEM as duas barras (30/12, foto circulada):
+     nada de aba do arquivo, +, Copiar, nome do site, PC/Celular, Salvo,
+     Projeto, React nem Baixar site. Sobram so icones discretos flutuando
+     no canto da previa: olho (ver o site), </> (ver o codigo) e tela
+     cheia; na conversa, o icone pequeno de ver so o chat. Baixar o HTML
+     e pedindo no chat; edicao so pelo chat. Os botoes da segunda barra
+     continuam no DOM escondidos (.previa-cabecalho display:none) porque
+     o app.js e os comandos do chat clicam neles por baixo dos panos. -->
+<style id="modelo-claude-chat-css">
+#trabalho-previa,.previa-palco{display:flex!important;gap:0;background:#1f1f1e}
+.chat-col,.chat-coluna{flex:0 0 min(400px,38%)!important;width:min(400px,38%)!important;background:#262624!important;color:#f0efe9;border-right:1px solid #3a3a37;display:flex;flex-direction:column;min-height:0}
+.chat-col .chat,.chat-coluna .chat{background:transparent!important;display:flex;flex-direction:column;flex:1;min-height:0}
+.chat-topo,.chat-cabecalho{background:transparent!important;border-bottom:1px solid #3a3a37!important;color:#f0efe9!important;padding:10px 14px!important}
+.chat-topo-txt strong,.chat-cabecalho-txt strong{color:#f0efe9!important;font-size:14px}
+.chat-topo-txt span,.chat-cabecalho-txt small{color:#a8a69c!important;font-size:12px}
+.chat-msgs{flex:1;overflow-y:auto;padding:18px 16px!important;background:transparent!important;display:flex;flex-direction:column;gap:14px}
+.chat-msgs .msg{max-width:100%!important;font-size:14.5px;line-height:1.55}
+.chat-msgs .msg.eu{align-self:flex-end;background:#3a3a37!important;color:#f5f4ee!important;border:none!important;border-radius:16px!important;padding:11px 15px!important;max-width:88%!important}
+.chat-msgs .msg.sistema{align-self:stretch;background:transparent!important;color:#e8e6dd!important;border:none!important;box-shadow:none!important;padding:2px 2px!important;border-radius:0!important}
+.chat-msgs .msg.sistema a{color:#4ade80}
+.cartao-arquivo-craft{display:flex;align-items:center;gap:12px;background:#30302e;border:1px solid #45453f;border-radius:14px;padding:12px 14px;margin:0 16px 10px;cursor:pointer;text-align:left;width:calc(100% - 32px);color:#f0efe9}
+.cartao-arquivo-craft:hover{background:#383836}
+.cartao-arquivo-craft .caf-icone{width:34px;height:34px;flex:0 0 34px;border-radius:9px;background:#14351f;color:#4ade80;display:flex;align-items:center;justify-content:center;font-size:17px}
+.cartao-arquivo-craft strong{display:block;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.cartao-arquivo-craft small{color:#a8a69c;font-size:12px}
+.chat-form{margin:0 14px 14px!important;background:#30302e!important;border:1px solid #45453f!important;border-radius:20px!important;padding:10px 12px!important;box-shadow:none!important}
+.chat-form textarea{background:transparent!important;color:#f5f4ee!important;border:none!important;font-size:15px!important}
+.chat-form textarea::placeholder{color:#8f8d82!important}
+.previa-col,.site-coluna{flex:1!important;min-width:0;background:#f7f6f2!important;display:flex;flex-direction:column;margin:10px 10px 10px 0;border-radius:16px;overflow:hidden;border:1px solid #e3e1d8;position:relative}
+/* Segunda barra fora da tela (nome, PC/Celular, Salvo, Projeto, React,
+   Baixar site): escondida, mas no DOM para o app.js nao quebrar. */
+.previa-topo,.previa-cabecalho{display:none!important}
+/* Icones discretos da previa, sem barra: olho + </> (+ tela cheia). */
+.icones-previa-craft{position:absolute;top:10px;right:10px;z-index:6;display:flex;gap:6px}
+.icones-previa-craft button{border:1px solid rgba(20,30,24,.14);background:rgba(255,255,255,.82);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);color:#4a4a44;font-size:13px;line-height:1;width:30px;height:30px;padding:0;border-radius:9px;cursor:pointer;display:grid;place-items:center;box-shadow:0 2px 8px rgba(20,30,24,.12)}
+.icones-previa-craft button:hover{background:#fff;color:#222}
+.icones-previa-craft button.ativo{background:#e2f5e9;color:#007a38;font-weight:700}
+.chat-cabecalho .btn-novo-chat{min-height:0!important;padding:5px 10px!important;font-size:12px!important}
+.codigo-craft{position:absolute;inset:0;overflow:auto;background:#1e1e1c;color:#d6f5df;font:12px/1.5 ui-monospace,Menlo,monospace;padding:16px;white-space:pre-wrap;word-break:break-all;z-index:5}
+.previa-stage,.previa-wrap{position:relative;flex:1;min-height:0}
+.btn-ver-site-modelo{display:none}
+@media(max-width:860px){
+ .chat-col,.chat-coluna{flex:1 1 100%!important;width:100%!important}
+ .previa-col,.site-coluna{display:none!important;margin:0;border-radius:0}
+ body.ver-site .chat-col,body.ver-site .chat-coluna{display:none!important}
+ body.ver-site .previa-col,body.ver-site .site-coluna{display:flex!important;flex:1 1 100%!important;width:100%}
+ .btn-ver-site-modelo{display:inline-grid!important;place-items:center;width:30px;height:30px;background:transparent;color:#a8a69c;border:none;border-radius:9px;font-size:15px;cursor:pointer;flex:0 0 auto}
+ .btn-ver-site-modelo:hover{background:#3a3a37;color:#fff}
+}
+</style>
+<script id="modelo-claude-chat-js">
+(function(){
+ function slugNome(){var e=document.getElementById('previa-site-nome')||document.getElementById('previa-nome-site');var n=(e&&e.textContent||'seu-site').trim().toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');return (n||'seu-site')+'.html';}
+ function htmlAtual(){var f=document.getElementById('previa-frame');if(!f)return '';if(f.srcdoc)return f.srcdoc;try{return '<!DOCTYPE html>\n'+f.contentDocument.documentElement.outerHTML;}catch(e){return '';}}
+ function montar(){
+  var previa=document.querySelector('.previa-col,.site-coluna');var chat=document.querySelector('.chat-col,.chat-coluna');var msgs=document.getElementById('chat-msgs');
+  if(!previa||!chat||document.querySelector('.icones-previa-craft'))return;
+  var barra=document.createElement('div');barra.className='icones-previa-craft';
+  barra.innerHTML='<button type="button" class="aba-olho ativo" title="Ver o site" aria-label="Ver o site">👁</button><button type="button" class="aba-codigo" title="Ver o código" aria-label="Ver o código">&lt;/&gt;</button>';
+  previa.appendChild(barra);
+  var stage=previa.querySelector('.previa-stage,.previa-wrap');
+  var codigo=document.createElement('pre');codigo.className='codigo-craft';codigo.hidden=true;if(stage)stage.appendChild(codigo);
+  var olho=barra.querySelector('.aba-olho'),cod=barra.querySelector('.aba-codigo');
+  olho.onclick=function(){codigo.hidden=true;olho.classList.add('ativo');cod.classList.remove('ativo');};
+  cod.onclick=function(){codigo.textContent=htmlAtual()||'Gere o site primeiro para ver o código.';codigo.hidden=false;cod.classList.add('ativo');olho.classList.remove('ativo');};
+  var cartao=document.createElement('button');cartao.type='button';cartao.className='cartao-arquivo-craft';
+  cartao.innerHTML='<span class="caf-icone">🌐</span><span style="min-width:0"><strong class="caf-nome">Seu site</strong><small>Código · HTML — toque para ver</small></span>';
+  if(msgs&&msgs.parentNode)msgs.parentNode.insertBefore(cartao,msgs.nextSibling);
+  cartao.onclick=function(){document.body.classList.add('ver-site');olho.click();};
+  var topo=chat.querySelector('.chat-topo,.chat-cabecalho');
+  if(topo&&!topo.querySelector('.btn-ver-site-modelo')){var vs=document.createElement('button');vs.type='button';vs.className='btn-ver-site-modelo';vs.textContent='👁';vs.title='Ver o site';vs.setAttribute('aria-label','Ver o site');vs.onclick=function(){document.body.classList.add('ver-site');};topo.appendChild(vs);}
+  function atualizar(){var nome=slugNome();cartao.querySelector('.caf-nome').textContent=nome.replace(/\.html$/,'').replace(/-/g,' ');}
+  atualizar();setInterval(atualizar,1500);
+ }
+ if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',montar);else montar();
+})();
+</script>
+<!-- REGRAS-CHAT-30-12 (Derick): baixar HTML pedindo no chat; SEM edicao manual, so pelo chat. -->
+<style id="sem-edicao-manual-css">
+#btn-editar,#btn-editar-todo,#btn-editar-textos,#painel-edicao,#painel-editar,#barra-editar,#barra-edicao,#editar-dica,#editar-confirmacao,.btn-editar,.btn-editar-todo,#btn-foto-capa-todo,#btn-titulo-todo,#btn-foto-capa-previa,#btn-titulo-previa{display:none!important}
+</style>
+</body>
+</html>
